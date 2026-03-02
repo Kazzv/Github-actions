@@ -1,0 +1,17 @@
+name: prueba
+
+run-name: Probando...
+
+on: push 
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hola
+        run: echo "Hola"
+      - name: Repo
+        uses: actions/checkout@v6
+      - name: listar
+        run: ls -la
